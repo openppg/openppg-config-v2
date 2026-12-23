@@ -1,6 +1,6 @@
 {
   "name": "OpenPPG Controller Firmware",
-  "version": "8.1-rc4",
+  "version": "8.1-rc5",
   "new_install_prompt_erase": true,
   "new_install_prevent_erase": true,
   "builds": [
