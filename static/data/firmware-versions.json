@@ -1,17 +1,17 @@
 {
   "versions": [
     {
-      "version": "8.1-rc4",
-      "folder": "v8.1-rc4",
+      "version": "8.1-rc5",
+      "folder": "v8.1-rc5",
       "release_date": "2026-12-23",
       "is_prerelease": true,
-      "description": "Public beta with factory checks removed and Bluetooth update progress on screen",
+      "description": "Public beta: change Chill and Sport from the phone while armed",
       "changelog": [
-        "Removes the factory ESC, BMS and throttle calibration prompts from startup",
-        "Keeps the RC3 fix that prevents Bluetooth updates from starting while arming",
-        "Requires the controller to be disarmed for remote Chill and Sport changes",
-        "Shows progress and results for Bluetooth updates started from RC4",
-        "Ramps Bluetooth cruise changes and improves ESC and BMS communication",
+        "Chill and Sport can be changed from the phone while armed; power ramps smoothly to the new mode and the throttle keeps working during the change",
+        "Letting go of the throttle during a change to Chill drops power to idle at Sport's faster rate",
+        "Changing modes in cruise keeps the cruise power you set",
+        "Leaving cruise follows your current throttle position right away",
+        "Includes everything in RC4: no factory checks at startup, Bluetooth update progress on screen, and ESC and BMS communication fixes",
         "Beta build. Test on the ground before flying and report anything unexpected."
       ]
     },
