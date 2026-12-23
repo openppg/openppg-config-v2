@@ -1,6 +1,21 @@
 {
   "versions": [
     {
+      "version": "8.1-rc4",
+      "folder": "v8.1-rc4",
+      "release_date": "2026-12-23",
+      "is_prerelease": true,
+      "description": "Public beta with factory checks removed and Bluetooth update progress on screen",
+      "changelog": [
+        "Removes the factory ESC, BMS and throttle calibration prompts from startup",
+        "Keeps the RC3 fix that prevents Bluetooth updates from starting while arming",
+        "Requires the controller to be disarmed for remote Chill and Sport changes",
+        "Shows progress and results for Bluetooth updates started from RC4",
+        "Ramps Bluetooth cruise changes and improves ESC and BMS communication",
+        "Beta build. Test on the ground before flying and report anything unexpected."
+      ]
+    },
+    {
       "version": "8.0",
       "folder": "v8.0",
       "release_date": "2026-06-22",
