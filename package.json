@@ -2,6 +2,9 @@
   "name": "doks",
   "version": "0.1.5",
   "private": true,
+  "engines": {
+    "node": ">=24"
+  },
   "hugo-bin": {
     "buildTags": "extended"
   },
